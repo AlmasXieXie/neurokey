@@ -1,0 +1,7 @@
+numpy>=2.0,<3
+scipy>=1.13,<2
+torch>=2.4,<3
+cryptography>=43.0,<50
+matplotlib>=3.9,<4
+customtkinter>=5.2.2,<6
+pytest>=8.0,<9pip install -r requirements.txt
